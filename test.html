@@ -2,6 +2,7 @@
 <html>
   <head>
     <title>First Test</title>
+    <meta name="viewport" content="width=device-width" initial-scale="1.0" />
     <style>
       body {
         background: rgb(36, 35, 35);
@@ -17,11 +18,21 @@
       }
       .goo-btn {
         display: flex;
+        justify-content: center;
         align-items: center;
         gap: 5px;
-        padding: 3px;
+        padding: 15px;
+        height: 30px;
         width: 100%;
-        padding-left: 100px;
+        border-radius: 15px;
+        border: solid 2px rgb(73, 72, 72);
+        background: rgb(73, 72, 72);
+        color: azure;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .goo-btn:hover {
+        cursor: pointer;
+        background: rgb(62, 61, 61);
       }
       .single {
         display: flex;
@@ -34,8 +45,8 @@
       .form {
         border: solid 1px #fff;
         border-radius: 10px;
-        padding: 30px;
         width: 270px;
+        padding: 30px;
       }
       .email {
         height: 23px;
@@ -46,11 +57,32 @@
         width: 100%;
       }
       .sign-in {
-        height: 30px;
+        height: 35px;
         width: 100%;
+        color: azure;
+        font-family: Arial, Helvetica, sans-serif;
+        background: rgb(69, 69, 213);
+        border: solid 2px rgb(61, 61, 217);
+        border-radius: 10px;
+        transition: background 0.5s ease-in-out;
+      }
+      .sign-in:hover {
+        cursor: pointer;
+        background: rgb(51, 51, 227);
       }
       .txt {
         text-align: center;
+        color: azure;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .or {
+        color: azure;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-bottom: 20px;
+      }
+      label {
+        color: azure;
+        font-family: Arial, Helvetica, sans-serif;
       }
     </style>
   </head>
@@ -68,10 +100,10 @@
           alt="This is a google icon"
           class="goo-img"
         />
-        Google</button
+        <strong>Google</strong></button
       ><br />
-      ---------- Or continue with email ----------
-      <form action="Youtube.com">
+      <div class="or">---------- Or continue with email ---------</div>
+      <form action="https://www.youtube.com/">
         <label for="email">Email</label><br />
         <input
           type="text"
